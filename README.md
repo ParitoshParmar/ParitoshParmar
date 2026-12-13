@@ -1,7 +1,7 @@
 - 👋 Hi, I’m [ParitoshParmar](https://paritoshparmar.github.io/)
 - 👀 I’m interested in Computer Vision, especially, Video Understanding
 - ✨ My latest projects:
-  - Check out MyoMechanix: 💪 Biomechanically-Grounded Compositional AI-Coach for Next Generation Interactive AI Fitness Coaching 🏋️‍♀️ and more! [[Project Page](https://haoyin116.github.io/MyoMechanix/)] [[Dataset,Code] (https://github.com/HaoYin116/MyoMechanix)]
+  - Check out **MyoMechanix:** 💪 [Biomechanically-Grounded Compositional AI-Coach](https://arxiv.org/abs/2608.26094) for Next Generation Interactive AI Fitness Coaching 🏋️‍♀️ and more! [[Project Page](https://haoyin116.github.io/MyoMechanix/)] [[Dataset,Code](https://github.com/HaoYin116/MyoMechanix)]
   - [CausalChaos! Dataset for Causal Video Question Answering](https://arxiv.org/abs/2404.01299) [NeurIPS 2024] [[Dataset,Code](https://github.com/LUNAProject22/CausalChaos)]
   - [NeuroSymbolic Approach for Action Quality Assessment](https://arxiv.org/abs/2403.13798) [🏆 CVPR 2024 CVSports Best Paper Award] [[Code,Dataset](https://github.com/laurenok24/NSAQA)] [[Demo](https://huggingface.co/spaces/X-NS/NSAQA)]
   - [Fine-grained Exercise Action Quality Assessment](https://github.com/ParitoshParmar/Fitness-AQA): _Novel Domain Knowledge-Informed Self-Supervised Pose-Motion Contrastive Approaches for Fine-grained Action Quality Assessment_ (can be used for _Diving_ as well!) + _Fitness-AQA_ dataset
